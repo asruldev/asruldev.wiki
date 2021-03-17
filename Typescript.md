@@ -14,3 +14,13 @@ Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untu
 - Tipe Data Typescript
 - Array
 - Tupples
+
+## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 2 (?)
+
+**Link**: https://meet.google.com/npm-ozjz-gdm
+
+**Materi**:
+
+- Enum
+- Object
+- Dll
