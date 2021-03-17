@@ -1,3 +1,5 @@
-Apa saja yang akan dipelajari?
-* Node Js Series
-* Typescript Dasar
+### Donasi
+
+- BCA 
+- OVO
+- DANA
