@@ -1,5 +1,3 @@
-![Asrul Harahap](https://avatars.githubusercontent.com/u/15111402?s=460&u=45b173751152aabf908c1d6c2b7e021e6621fc17&v=4)
-
 ## Saya Asrul <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="hi">
 
 Saya seorang developer di Maleo, saya mempelajari teknologi dibawah ini :point_down:.
