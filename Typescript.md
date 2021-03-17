@@ -4,8 +4,10 @@ Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untu
 
 ## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 1 (Sabtu, 20 Maret 2021 @ 21:00 wib)
 
-Link: https://meet.google.com/npm-ozjz-gdm
-Materi:
+**Link**: https://meet.google.com/npm-ozjz-gdm
+
+**Materi**:
+
 - Intro
 - Intall TSC
 - Kenalan dengan Typescript
