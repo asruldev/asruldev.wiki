@@ -1,3 +1,5 @@
+[![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](https://github.com/asruldev/asruldev/wiki/Javascript)
+
 ### Pengantar
 
 Selamat bagi teman-teman yang memutuskan untuk mengikuti series pembelajaran **javascript** ini, Pada series ini Anda akan belajar Javascript dari dasar hingga tingkat menengah. Dan pada akhir series ini Anda akan diminta untuk membuat sebuah proyek akhir, yang dikirimkan ke email [talkasrul@gmail.com](mailto:talkasrul@gmail.com). Ini hanya menguji tingkat keseriusan anda dalam mengikuti pembelajaran saja.
