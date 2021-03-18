@@ -8,11 +8,11 @@ Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untu
 
 **Materi**:
 
-- Intro Sebelum ke Typescript
-- Install Typescript
-- Tipe Data Typescript
-- Array
-- Tupples
+- [Intro Sebelum ke Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#intro-sebelum-ke-typescript)
+- [Install Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#install-typescript)
+- [Tipe Data Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-data)
+- [Array di Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#array)
+- [Tuples](https://github.com/asruldev/asruldev/wiki/Typescript#tuples)
 
 #### Intro Sebelum ke Typescript
 
@@ -35,8 +35,20 @@ Saat tulisan ini dibuat versi typescript adalah `4.2.3`, bisa dicek jika sudah t
 ![tsc version](https://github.com/AsrulLove/img-db/blob/master/asruldev/tsc-v.png?raw=true) 
 
 #### Tipe Data
+
+Mari kita lihat tipe data pada javascript dan typescript pada tabel berikut.
+
+|No|Javascript|Typescript|
+|:---:|--------------|---------|
+|1|number  | number |
+
+ 
 #### Array
-#### Tupples
+Pada array typescript menyediakan class Array<T> dengan tambahan type yang bisa didefinisikan ulang untuk tipe data yang akan disimpan pada array tersebut.
+
+
+#### Tuples
+Tuple adalah
 
 
 ## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 2 (?)
