@@ -1,6 +1,6 @@
 [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](https://github.com/asruldev/asruldev/wiki/Typescript) 
 
-Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untuk mengisi materi Typescript di grub WA miliknya. Karena itulah kita akhirnya hari ini bisa belajar bersama.
+Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untuk mengisi materi Typescript di grub komunitas miliknya. Karena itulah kita akhirnya hari ini bisa belajar bersama.
 
 ## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 1 (Sabtu, 20 Maret 2021 @ 21:00 wib)
 
@@ -14,6 +14,10 @@ Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untu
 - [Array di Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#array)
 - [Tuples](https://github.com/asruldev/asruldev/wiki/Typescript#tuples)
 
+
+***
+
+
 #### Intro Sebelum ke Typescript
 
 Sebelum berlarut ke Typescript mari kita sedikit mengulang pelajaran javascript karena typescript tidak terlepas dari pemahaman javascript, kalau kita cek ke web resmi [typescript](https://typescriptlang.org) maka akan banyak sekali javascript munncul karena typescript adalah superset dari javascript.
@@ -24,13 +28,13 @@ Kode yang ada dii javascript akann tersedia pada typescript tapi bukan sebalikny
 
 #### Install Typescript
 
-Typescript akan di_compile_ ke javascript, karena hal tersebut maka typescript bisa di jalankan (runnig) setelah mendapatkann hasil _compil_. _Compiler_ tersebut dinamakan Typesctipt Compiler atau TSC. Cara install TSC adalah dengan perintah `npm install -g typescript`.
+Typescript akan di_compile_ ke javascript, karena hal tersebut maka typescript bisa di jalankan (_runing_) setelah mendapatkann hasil _compil_. _Compiler_ tersebut dinamakan **Typesctipt Compiler** atau TSC. Cara install TSC adalah dengan perintah `npm install -g typescript`.
 
 ![Typescript compiler](https://github.com/AsrulLove/img-db/blob/master/asruldev/install-typescript.png?raw=true)
 
 Saat melakukan install ada `-g` yang artinya install yang dilakukan bukan di project tapi di machine kita atau global pada sistem operasi tersebut.
 
-Saat tulisan ini dibuat versi typescript adalah `4.2.3`, bisa dicek jika sudah terinstal dengan perintah `tsc -v`. Perhatikan ganbar berikut.
+Saat tulisan ini dibuat versi typescript adalah `4.2.3`, bisa dicek versinya jika sudah terinstal dengan perintah `tsc -v`. Perhatikan gambar berikut.
 
 ![tsc version](https://github.com/AsrulLove/img-db/blob/master/asruldev/tsc-v.png?raw=true) 
 
@@ -41,6 +45,10 @@ Mari kita lihat tipe data pada javascript dan typescript pada tabel berikut.
 |No|Javascript|Typescript|
 |:---:|--------------|---------|
 |1|number  | number |
+
+Referensi 📚 
+- [Tipe data Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+- [Tipe data Typescript](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
  
 #### Array
