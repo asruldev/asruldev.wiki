@@ -8,12 +8,36 @@ Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untu
 
 **Materi**:
 
-- Intro
-- Intall TSC
-- Kenalan dengan Typescript
+- Intro Sebelum ke Typescript
+- Install Typescript
 - Tipe Data Typescript
 - Array
 - Tupples
+
+#### Intro Sebelum ke Typescript
+
+Sebelum berlarut ke Typescript mari kita sedikit mengulang pelajaran javascript karena typescript tidak terlepas dari pemahaman javascript, kalau kita cek ke web resmi [typescript](https://typescriptlang.org) maka akan banyak sekali javascript munncul karena typescript adalah superset dari javascript.
+
+![Typescript Lang](https://github.com/AsrulLove/img-db/blob/master/asruldev/ts-web.png?raw=true)
+
+Kode yang ada dii javascript akann tersedia pada typescript tapi bukan sebaliknya kode typescript belum tentu ada pada javascript.
+
+#### Install Typescript
+
+Typescript akan di_compile_ ke javascript, karena hal tersebut maka typescript bisa di jalankan (runnig) setelah mendapatkann hasil _compil_. _Compiler_ tersebut dinamakan Typesctipt Compiler atau TSC. Cara install TSC adalah dengan perintah `npm install -g typescript`.
+
+![Typescript compiler](https://github.com/AsrulLove/img-db/blob/master/asruldev/install-typescript.png?raw=true)
+
+Saat melakukan install ada `-g` yang artinya install yang dilakukan bukan di project tapi di machine kita atau global pada sistem operasi tersebut.
+
+Saat tulisan ini dibuat versi typescript adalah `4.2.3`, bisa dicek jika sudah terinstal dengan perintah `tsc -v`. Perhatikan ganbar berikut.
+
+![tsc version](https://github.com/AsrulLove/img-db/blob/master/asruldev/tsc-v.png?raw=true) 
+
+#### Tipe Data
+#### Array
+#### Tupples
+
 
 ## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 2 (?)
 
