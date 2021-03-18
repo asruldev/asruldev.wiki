@@ -1,3 +1,3 @@
-[![Instagram Badge](https://img.shields.io/badge/asruldev%20-%23E4405F.svg?&style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/asruldev)
+[![Instagram Badge](https://img.shields.io/badge/asruldev%20-%23E4405F.svg?&style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/asrul.dev)
 [![Ubuntu Badge](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://discourse.ubuntu.com/u/asruldev)
 [![Whatsapp Badge](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6281211752502)
