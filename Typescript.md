@@ -38,6 +38,36 @@ Saat tulisan ini dibuat versi typescript adalah `4.2.3`, bisa dicek versinya jik
 
 ![tsc version](https://github.com/AsrulLove/img-db/blob/master/asruldev/tsc-v.png?raw=true) 
 
+#### Hello World
+
+Setelah Typescript sudah terinstall, saatya melakukan ritual pertama yaitu ritual **Hello World!** (ini kebiasaan enntah sejak kapan, tapi yasudahlah).
+
+Buat folder dengan nama **belajar-ts** (bebas sih sebenarnya)
+Buat file dengan nama index.ts lalu tulis kode program didalamnya
+
+```typescript
+console.log('Hello world!')
+```
+
+Jalankan dengan perintah berikut di terminal sesuai letak file
+
+```bash
+tsc index.ts
+```
+
+Secara otomatis typescript akan mennghasilkan file javascript yang siap untuk dijalakan dengan perinntah berikut.
+
+```bash
+node index.js
+```
+
+Lebih jelasnya perhatikan gambar berikut.
+
+![TSC Hello World]()
+
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
 #### Tipe Data
 
 Javascript adalah berupa _dynamically-typed languages_ atau bisa dikatakan bahasa pemrograman yang tidak mengutamakan tipe data. Tidak perlu mendeklarasikan jenis tipe data dari suatu variabel setiap saat. Tipe data akan dideklarasikan secara otomatis diawal program dijalankan. Dengan kata lain memungkinkan untuk menggunakan nama peubah yang sama dengan jenis data yang berbeda. Tetapi pada typescript jenis tipe data itu sangat penting.
