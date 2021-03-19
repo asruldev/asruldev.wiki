@@ -40,6 +40,20 @@ Saat tulisan ini dibuat versi typescript adalah `4.2.3`, bisa dicek versinya jik
 
 #### Tipe Data
 
+Javascript adalah berupa _dynamically-typed languages_ atau bisa dikatakan bahasa pemrograman yang tidak mengutamakan tipe data. Tidak perlu mendeklarasikan jenis tipe data dari suatu variabel setiap saat. Tipe data akan dideklarasikan secara otomatis diawal program dijalankan. Dengan kata lain memungkinkan untuk menggunakan nama peubah yang sama dengan jenis data yang berbeda. Tetapi pada typescript jenis tipe data itu sangat penting.
+
+```js
+let foo = 42;        // foo saat ini adalah angka
+foo = 'bar';         // foo saat ini adalah string
+foo = true;          // foo saat ini adalah boolean
+```
+
+```ts
+let foo = 42;        // foo saat ini adalah angka
+foo = 'bar';         // dapat pesan error: Type 'string' is not assignable to type 'number'
+foo = true;          // dapat pesan error: Type 'boolean' is not assignable to type 'number'
+```
+
 Mari kita lihat tipe data pada javascript dan typescript pada tabel berikut.
 
 **Tipe Data Primitif**
