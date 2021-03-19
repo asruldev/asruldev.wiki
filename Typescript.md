@@ -57,7 +57,7 @@ foo = 'bar';         // dapat pesan error: Type 'string' is not assignable to ty
 foo = true;          // dapat pesan error: Type 'boolean' is not assignable to type 'number'
 ```
 
-Coding time >>>>>>
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
 ***
 
