@@ -87,6 +87,12 @@ foo = 'bar';         // dapat pesan error: Type 'string' is not assignable to ty
 foo = true;          // dapat pesan error: Type 'boolean' is not assignable to type 'number'
 ```
 
+Pada typescript variable yang tidak diberi nilai sejak awal maka harus diberi jenis tipe data seperti berikut.
+
+```ts
+let language: string = 'TypeScript';
+```
+
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
 ***
@@ -114,7 +120,7 @@ Tipe data 2 yaitu:
 `null` adalah tipe data jika dicek tipenya berupa object tapi merupakan tipe primitif, ini merupakan bug yang telah terjadi dari awal javascript yang dibiarkan begitu saja karena jika diubah akan memakann banyak waktu karena akan sangat banyak yang harus dikerjakan.
 Lebih lanjut [baca disini](https://qastack.id/programming/18808226/why-is-typeof-null-object)
 
-**Tipe Data tambahan Typescript***
+**Tipe Data tambahan Typescript**
 * any
 * union
 * intersection
@@ -125,14 +131,40 @@ Lebih lanjut [baca disini](https://qastack.id/programming/18808226/why-is-typeof
 Referensi 📚 
 - [Tipe data Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 - [Tipe data Typescript](https://www.typescriptlang.org/docs/handbook/basic-types.html)
-
  
 #### Array
-Pada array typescript menyediakan class Array<T> dengan tambahan type yang bisa didefinisikan ulang untuk tipe data yang akan disimpan pada array tersebut.
+Pada array typescript ada 2 cara untuk menentukan array, yaitu:  
 
+**Array<T>**, dengan tambahan type yang bisa didefinisikan ulang untuk tipe data yang akan disimpan pada array tersebut, contohnya:
+
+```ts
+let students: Array<string>
+students = ['Asrul Harahap', 'Anis Fikriyyah', 'Ghazalla Tisha']
+```
+
+Menambahkan []ke tipe elemen array yang diharapkan. Misalnya, jika ingin mengetik array yang memiliki banyak nilai angka, Anda dapat melakukannya seperti ini:
+
+```ts
+let numbers: number[]
+numbers = [2, 3, 5, 7, 11]
+```
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
 
 #### Tuples
-Tuple adalah
+Tuple adalah array dengan jumlah elemen tertentu. Salah satu kasus penggunaan umum untuk ini adalah menyimpan koordinat 2D dalam format [x, y]. 
+
+```ts
+const position: [number, number] = [19287, 24987];
+```
+
+Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang diharapkan tuple, TypeScript akan menampilkan error.
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
 
 
 ## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 2 (?)
