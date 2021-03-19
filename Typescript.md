@@ -63,7 +63,7 @@ node index.js
 
 Lebih jelasnya perhatikan gambar berikut.
 
-![TSC Hello World]()
+![TSC Hello World](https://github.com/AsrulLove/img-db/blob/master/asruldev/tsc-compiler.png?raw=true)
 
 
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
