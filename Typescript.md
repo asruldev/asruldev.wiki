@@ -42,9 +42,33 @@ Saat tulisan ini dibuat versi typescript adalah `4.2.3`, bisa dicek versinya jik
 
 Mari kita lihat tipe data pada javascript dan typescript pada tabel berikut.
 
-|No|Javascript|Typescript|
-|:---:|--------------|---------|
-|1|number  | number |
+**Tipe Data Primitif**
+
+| No. |Javascript |Typescript|Keterangan                     |
+|:---:|-----------|----------|-------------------------------|
+| 1   | undefined | undefined|typeof instance === "undefined"|
+| 2   | boolean   | boolean  |typeof instance === "boolean"  |
+| 3   | number    | number   |typeof instance === "number"   |
+| 4   | string    | string   |typeof instance === "string"   |
+| 5   | bigint    | bigint   |typeof instance === "bigint"   |
+| 6   | symbol    | symbol   |typeof instance === "symbol"   |
+
+**Tipe Data Struktural**
+Tipe data 2 yaitu:
+1. Object
+2. Function
+
+**Tipe Data Struktural tapi Primitif**
+`null` adalah tipe data jika dicek tipenya berupa object tapi merupakan tipe primitif, ini merupakan bug yang telah terjadi dari awal javascript yang dibiarkan begitu saja karena jika diubah akan memakann banyak waktu karena akan sangat banyak yang harus dikerjakan.
+Lebih lanjut [baca disini](https://qastack.id/programming/18808226/why-is-typeof-null-object)
+
+**Tipe Data tambahan Typescript***
+* any
+* union
+* intersection
+* enum
+* void
+* advance
 
 Referensi 📚 
 - [Tipe data Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
