@@ -1,4 +1,4 @@
-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](https://github.com/asruldev/asruldev/wiki/React)
+[![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](https://github.com/asruldev/asruldev/wiki/React)
 
 Selamat siang teman-teman, saya ingin bercerita bahwa saya belajar react sudah lama sekali sejak 2018 tetapi react itu tidak berhenti saat itu juga beberapa kali terjadi update dan saya sudah sangat ketinggalan, maka dari itu hari ini (Minggu, 21 Maret 2020) saya akann belajar kembali framework **react**. Berharap saya masih dapat mengikutinya dengan baik karena react sudah lebih modern yang didalamnya telah ada hooks sehingga functional component sangat powerfull untuk digunakan. Semoga kita dapat mennikmati materi ini 🙏🏻
 
@@ -33,6 +33,3 @@ Setelah selesai maka akan didapatkan folder dengan nama **my-web** dan isinya me
 ![CRA struktur](https://github.com/AsrulLove/img-db/blob/master/asruldev/struktur-cra.png?raw=true)
 
 Didalamnya terdapat folder node_modules, public, dan src. Folder tempat kerja yang akan kita gunakan adalah folder scr dengan diawali file index.js.
-
-
-
