@@ -14,7 +14,7 @@ I'm a Software Engineer who loves teaching others to code. As a mentor for Softw
 #### Social Activity
 
 - 30 Hari Javascript (finished)
-- Diskusi Pemograman Pemula - via [Meet](https://meet.google.com/npm-ozjz-gdm) (ongoing)
+- Malam minggu coding - via [Meet](https://meet.google.com/npm-ozjz-gdm) setiap Sabtu jam 21.00 wib
 
 #### Education
 
