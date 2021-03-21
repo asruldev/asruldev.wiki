@@ -39,6 +39,8 @@ Sintaks atau cara penulisan HTML biasanya terlihat seperti ini:
 
 Cobalah untuk mengetikkan contoh kode tersebut di dalam [codepen](https://codepen.io/pen/). Lihatlah secara langsung hasilnya di situ.
 
+![codepen](https://github.com/AsrulLove/img-db/blob/master/asruldev/codepen.png?raw=true)
+
 Sebagai pengetahuan umum, istilah sintaks merupakan kosa kata (vocabulary) dan tata bahasa (grammar) dari sebuah bahasa komputer, markup, dan pemrograman. Sama saja dengan kata-kata dan perintah-perintah ataupun instruksi untuk disusun sebagai sebuah hasil tertentu yang biasanya merupakan program aplikasi. Kita menggunakan sintaks tertentu untuk membuat pernyataan (statement) program, instruksi untuk bisa dieksekusi oleh browser, compiler, atau interpreter.
 
 Kembali ke HTML, biasanya setiap dokumen HTML yang bagus dan valid memiliki dua bagian utama berikut:
