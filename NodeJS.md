@@ -2,9 +2,7 @@
 
 ### Pengantar
 
-Semamat bagi teman-teman yang memutuskan untuk mengikuti series pembelajaran **javascript** ini, Pada series ini Anda akan belajar Javascript dari dasar hingga tingkat menengah. Dan pada akhir series ini Anda akan diminta untuk membuat sebuah proyek akhir, yang dikirimkan ke email [talkasrul@gmail.com](mailto:talkasrul@gmail.com). Ini hanya menguji tingkat keseriusan anda dalam mengikuti pembelajaran saja.
-
-Untuk diskusi saya telah siapkan group [Telegram](https://t.me/joinchat/KEE0phS9ZCuR8O7a8F31qA)
+Semamat bagi teman-teman yang memutuskan untuk mengikuti series pembelajaran **nodejs** ini. Untuk diskusi saya telah siapkan group [Telegram](https://t.me/joinchat/KEE0phS9ZCuR8O7a8F31qA)
 
 ### Persyaratan
 
@@ -13,9 +11,8 @@ Untuk mengikuti series ini Anda perlu:
 1. Motivasi yang tinggi
 2. Laptop dengan OS apasaja (rekomendasi: Linux)
 3. Koneksi Internet
-4. Browser (rekomendasi: Google Chrome)
-5. Teks Editor (rekomendasi: VS Code)
-6. Kopi dan Snek (optional)
+4. Teks Editor (rekomendasi: VS Code)
+5. Kopi dan Snek (optional)
 
 ### Persiapan
 
