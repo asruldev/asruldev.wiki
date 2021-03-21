@@ -6,8 +6,14 @@ Pada tulisan ini saya tulis dari dasar, sehingga Anda tidak perlu khawatir untuk
 
 ### Daftar Isi
 
-- [ ] Apa itu React
-- [ ] Install CRA
+- [x] Apa itu React
+- [x] Install CRA
+- [ ] React Component
+- [ ] Value pada Component
+- [ ] Style React
+- [ ] Event Klik
+- [ ] Hooks
+- [ ] useState
 
 ### Apa itu React
 
