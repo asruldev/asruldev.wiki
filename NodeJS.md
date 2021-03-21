@@ -1,1 +1,3 @@
-Ini akan ditulis tutorial nodejs
+![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](https://github.com/asruldev/asruldev/wiki/Nodejs)
+
+Halo, browwww....
