@@ -10,7 +10,7 @@ Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untu
 
 - [x] [Intro Sebelum ke Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#intro-sebelum-ke-typescript)
 - [x] [Install Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#install-typescript)
-- [x] [Install Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#ts-node)
+- [x] [Ts Node](https://github.com/asruldev/asruldev/wiki/Typescript#ts-node)
 - [x] [Tipe Data Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-data)
 - [x] [Array di Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#array)
 - [x] [Tuples](https://github.com/asruldev/asruldev/wiki/Typescript#tuples)
