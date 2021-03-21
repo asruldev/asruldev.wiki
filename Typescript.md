@@ -2,23 +2,24 @@
 
 Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untuk mengisi materi Typescript di grub komunitas miliknya. Karena itulah kita akhirnya hari ini bisa belajar bersama.
 
-## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 1 (Sabtu, 20 Maret 2021 @ 21:00 wib)
+## ✅ [Join Meet 1st](https://meet.google.com/npm-ozjz-gdm) (Sabtu, 20 Maret 2021 @ 21:00 wib)
 
 **Link**: https://meet.google.com/npm-ozjz-gdm
 
 **Materi**:
 
-- [Intro Sebelum ke Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#intro-sebelum-ke-typescript)
-- [Install Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#install-typescript)
-- [Tipe Data Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-data)
-- [Array di Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#array)
-- [Tuples](https://github.com/asruldev/asruldev/wiki/Typescript#tuples)
+- [x] [Intro Sebelum ke Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#intro-sebelum-ke-typescript)
+- [x] [Install Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#install-typescript)
+- [x] [Install Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#ts-node)
+- [x] [Tipe Data Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-data)
+- [x] [Array di Typescript](https://github.com/asruldev/asruldev/wiki/Typescript#array)
+- [x] [Tuples](https://github.com/asruldev/asruldev/wiki/Typescript#tuples)
 
 
 ***
 
 
-#### Intro Sebelum ke Typescript
+### Intro Sebelum ke Typescript
 
 Sebelum berlarut ke Typescript mari kita sedikit mengulang pelajaran javascript karena typescript tidak terlepas dari pemahaman javascript, kalau kita cek ke web resmi [typescript](https://typescriptlang.org) maka akan banyak sekali javascript munncul karena typescript adalah superset dari javascript.
 
@@ -26,7 +27,9 @@ Sebelum berlarut ke Typescript mari kita sedikit mengulang pelajaran javascript 
 
 Kode yang ada dii javascript akann tersedia pada typescript tapi bukan sebaliknya kode typescript belum tentu ada pada javascript.
 
-#### Install Typescript
+:books: Cek materi javascript [disini](https://github.com/asruldev/asruldev/wiki/Javascript)
+
+### Install Typescript
 
 Typescript akan di_compile_ ke javascript, karena hal tersebut maka typescript bisa di jalankan (_runing_) setelah mendapatkann hasil _compil_. _Compiler_ tersebut dinamakan **Typesctipt Compiler** atau TSC. Cara install TSC adalah dengan perintah `npm install -g typescript`.
 
@@ -68,7 +71,23 @@ Lebih jelasnya perhatikan gambar berikut.
 
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
-#### Tipe Data
+### TS Node
+
+TS Node adalah tools yang digunakan untuk tahap development agar kode `.ts` tidak perlu di compile dapat dijalankan secara langsung. Cara install TS Node seperti berikut:
+
+```bash
+npm install -g ts-node
+```
+
+Lalu cara gunakannya dengan perintah berikut:
+
+```bash
+ts-node <file.ts>
+```
+
+Selengkapnya cek di [sini](https://www.npmjs.com/package/ts-node)
+
+### Tipe Data
 
 Javascript adalah berupa _dynamically-typed languages_ atau bisa dikatakan bahasa pemrograman yang tidak mengutamakan tipe data. Tidak perlu mendeklarasikan jenis tipe data dari suatu variabel setiap saat. Tipe data akan dideklarasikan secara otomatis diawal program dijalankan. Dengan kata lain memungkinkan untuk menggunakan nama peubah yang sama dengan jenis data yang berbeda. Tetapi pada typescript jenis tipe data itu sangat penting.
 
@@ -132,7 +151,7 @@ Referensi 📚
 - [Tipe data Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 - [Tipe data Typescript](https://www.typescriptlang.org/docs/handbook/basic-types.html)
  
-#### Array
+### Array
 Pada array typescript ada 2 cara untuk menentukan array, yaitu:  
 
 **Array<T>**, dengan tambahan type yang bisa didefinisikan ulang untuk tipe data yang akan disimpan pada array tersebut, contohnya:
@@ -153,7 +172,7 @@ numbers = [2, 3, 5, 7, 11]
 
 ***
 
-#### Tuples
+### Tuples
 Tuple adalah array dengan jumlah elemen tertentu. Salah satu kasus penggunaan umum untuk ini adalah menyimpan koordinat 2D dalam format [x, y]. 
 
 ```ts
