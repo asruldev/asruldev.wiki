@@ -1,8 +1,10 @@
 Selamat datang di tahap persiapan belajar web HTML, CSS dan DOM, Saya harap agar Anda antusias untuk meningkatkan pengetahuan dasarmu! Kami yakin bahwa Anda akan mengalami petualangan yang sangat seru mengikuti tulisan ini. Agar kami lebih semangat melakukan pembaharuan materi Anda boleh berdonasi dan kami telah menyiapkan beberapa pilihan untuk itu, ada pada sebelah kanan tulisan ini.
 
-### Apa saja yang akan kita lakukan, pahami, dan selesaikan dalam beberapa hari ke depan?
-
-Berikut berbagai modul kegiatan inti yang dapat kamu lihat, baca, tonton, lakukan, dan sebagainya. Ikuti tiap checklist yang bisa kamu lakukan. Jika ada yang belum selesai, boleh saja ditunda ke hari berikutnya. Yang penting secara pribadi dalam sepekan kamu harus bisa menyelesaikan semuanya.
+### Daftar Isi
+- [ ] HTML Dasar
+- [ ] HTML Form
+- [ ] CSS Dasar
+- [ ] CSS Flex
 
 ### HTML dasar
 
