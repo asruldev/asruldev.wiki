@@ -2,7 +2,10 @@
 
 Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untuk mengisi materi Typescript di grub komunitas miliknya. Karena itulah kita akhirnya hari ini bisa belajar bersama.
 
+<details>
+<summary>
 ## ✅ [Join Meet 1st](https://meet.google.com/npm-ozjz-gdm) (Sabtu, 20 Maret 2021 @ 21:00 wib)
+</summary>
 
 **Link**: https://meet.google.com/npm-ozjz-gdm
 
@@ -17,7 +20,6 @@ Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untu
 
 
 ***
-
 
 ### Intro Sebelum ke Typescript
 
@@ -184,7 +186,7 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
 ***
-
+</details>
 
 ## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 2 (?)
 
