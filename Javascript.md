@@ -268,7 +268,7 @@ Ditanyakan: Luas lingkaran?
 
 Jawab:
 
-Luas = π × r²
+![Luas lingkaran](https://render.githubusercontent.com/render/math?math=luas = \pi . r^{2})
 
 Luas = 22/7 × 7²
 
