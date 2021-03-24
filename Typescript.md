@@ -187,8 +187,7 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 </details>
 
 
-<details>
-<summary>✅ Episode 2 - Sabtu, 27 Maret 2021 @ 21:00 wib</summary>
+✅ Episode 2 - Sabtu, 27 Maret 2021 @ 21:00 wib
 
 **Link**: https://meet.google.com/npm-ozjz-gdm
 
@@ -197,4 +196,3 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 - Enum
 - Object
 - Dll
-</details>
