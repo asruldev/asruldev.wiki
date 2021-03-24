@@ -3,8 +3,8 @@
 Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untuk mengisi materi Typescript di grub komunitas miliknya. Karena itulah kita akhirnya hari ini bisa belajar bersama.
 
 <details>
-<summary>✅ Episode 1</summary>
-[Join Meet 1st](https://meet.google.com/npm-ozjz-gdm) (Sabtu, 20 Maret 2021 @ 21:00 wib)
+<summary>✅ Episode 1 - Sabtu, 20 Maret 2021 @ 21:00 wib</summary>
+
 **Link**: https://meet.google.com/npm-ozjz-gdm
 
 **Materi**:
@@ -186,7 +186,9 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 ***
 </details>
 
-## [Join Meet](https://meet.google.com/npm-ozjz-gdm) 2 (?)
+
+<details>
+<summary>✅ Episode 2 - Sabtu, 27 Maret 2021 @ 21:00 wib</summary>
 
 **Link**: https://meet.google.com/npm-ozjz-gdm
 
@@ -195,3 +197,4 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 - Enum
 - Object
 - Dll
+</details>
