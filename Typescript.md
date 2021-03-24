@@ -3,10 +3,8 @@
 Syukur Alhamdulillah, saya diajak pak [Astomo](https://wa.me/6285659249959) untuk mengisi materi Typescript di grub komunitas miliknya. Karena itulah kita akhirnya hari ini bisa belajar bersama.
 
 <details>
-<summary>
-## ✅ [Join Meet 1st](https://meet.google.com/npm-ozjz-gdm) (Sabtu, 20 Maret 2021 @ 21:00 wib)
-</summary>
-
+<summary>✅ Episode 1</summary>
+[Join Meet 1st](https://meet.google.com/npm-ozjz-gdm) (Sabtu, 20 Maret 2021 @ 21:00 wib)
 **Link**: https://meet.google.com/npm-ozjz-gdm
 
 **Materi**:
