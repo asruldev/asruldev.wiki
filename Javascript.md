@@ -254,11 +254,12 @@ Penyelesaian:
 
 Diketahui:
 
-d = 14 cm
 
-karena d = 2 × r maka:
+![Diameter lingkaran](https://render.githubusercontent.com/render/math?math=d%20=%2014%20cm)
 
-r = d/2
+karena ![Diameter lingkaran](https://render.githubusercontent.com/render/math?math=d%20=%202%20x%20r), maka:
+
+![Jari-jari lingkaran](https://render.githubusercontent.com/render/math?math=r%20=%20d%20/%202)
 
 r = 14/2
 
@@ -268,7 +269,7 @@ Ditanyakan: Luas lingkaran?
 
 Jawab:
 
-![Luas lingkaran](https://render.githubusercontent.com/render/math?math=luas = \pi . r^{2})
+![Luas lingkaran](https://render.githubusercontent.com/render/math?math=luas%20=%20\pi%20.%20r^{2})
 
 Luas = 22/7 × 7²
 
