@@ -1,3 +1,1 @@
-<p align="center">
-![MongoDB](https://docs.mongodb.com/images/mdb-vs-sql.png)
-</p>
+![Database](https://images.unsplash.com/photo-1544383835-bda2bc66a55d?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=2221&q=80)
