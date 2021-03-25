@@ -193,6 +193,55 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 
 **Materi**:
 
-- Enum
-- Object
-- Dll
+- [x] [Tipe Object](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-object)
+- [x] [Tipe Enum](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-enum)
+- [x] [Tipe Union](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-union)
+- [x] [Tipe Literal](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-literal)
+- [x] [Tipe Function](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-function)
+- [x] [Tipe Never](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-never)
+- [x] [Tipe Unknown dan Any](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-unknown-dan-any)
+
+
+***
+
+### Tipe Object
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
+
+### Tipe Enum
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
+
+### Tipe Union
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
+
+### Tipe Literal
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
+
+### Tipe Function
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
+
+### Tipe Never
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
+
+### Tipe Unknown dan Any
+
+[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+
+***
