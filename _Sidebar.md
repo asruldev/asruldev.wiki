@@ -1,3 +1,5 @@
+<a href="https://my.idcloudhost.com/aff.php?aff=7319"><img src="https://idcloudhost.com/wp-content/uploads/2017/01/300x250.png" height="200" width="300" border="0" alt="IDCloudHost | SSD Cloud Hosting Indonesia" /></a>
+
 ### Mau Donasi?
 
 - BCA: **5325 05 8851**
@@ -10,9 +12,6 @@
 
 ### Qriss APP
 ![Saweria](https://github.com/asruldev/asruldev/blob/master/img/saweria.png?raw=true)
-
-
-<a href="https://my.idcloudhost.com/aff.php?aff=7319"><img src="https://idcloudhost.com/wp-content/uploads/2017/01/300x250.png" height="200" width="300" border="0" alt="IDCloudHost | SSD Cloud Hosting Indonesia" /></a>
 
 <p align='center'>
 <a href="https://dev.to/asruldev"><img height="30" src="https://raw.githubusercontent.com/WaylonWalker/WaylonWalker/main/icon/dev.png"></a>&nbsp;&nbsp;
