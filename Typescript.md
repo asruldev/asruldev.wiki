@@ -195,22 +195,70 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 
 - [x] [Tipe Object](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-object)
 - [x] [Tipe Enum](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-enum)
-- [x] [Tipe Union](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-union)
-- [x] [Tipe Literal](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-literal)
-- [x] [Tipe Function](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-function)
-- [x] [Tipe Never](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-never)
-- [x] [Tipe Unknown dan Any](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-unknown-dan-any)
+- [ ] [Tipe Union](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-union)
+- [ ] [Tipe Literal](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-literal)
+- [ ] [Tipe Function](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-function)
+- [ ] [Tipe Never](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-never)
+- [ ] [Tipe Unknown dan Any](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-unknown-dan-any)
 
 
 ***
 
 ### Tipe Object
 
+Pada javascript/typescript cara mendasarkan untuk mengelompokkan dan menyebarkan data adalah dengan melalui object.
+
+```ts
+type Person = {
+  name: string;
+  age: number;
+  role: number;
+  location?: [number, number];
+}
+
+const person1: Person = {
+  name: 'Asrul Harahap',
+  age: 18,
+  role: 5,
+}
+
+const person2: Person = {
+  name: 'Anis Fikriyyah',
+  age: 17,
+  role: 100,
+  location: [10.829,  -12.00243]
+}
+```
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
 ***
 
 ### Tipe Enum
+
+Enum adalah salah satu dari sedikit fitur yang dimiliki TypeScript yang bukan merupakan ekstensi tipe dari JavaScript.
+
+Enum memungkinkan developer untuk mendefinisikan satu set konstanta. Menggunakan enum bisa memudahkan untuk mendokumentasikan maksud, atau membuat sekumpulan kasus yang berbeda.
+
+```ts
+enum Role {
+  ADMIN,
+  AUTHOR,
+  READ_ONLY,
+}
+
+type Person = {
+  name: string;
+  age: number;
+  role: Role;
+  location?: [number, number];
+};
+
+const person1: Person = {
+  name: 'Asrul Harahap',
+  age: 18,
+  role: Role.ADMIN,
+}
+```
 
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
