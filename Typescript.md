@@ -266,11 +266,29 @@ const person1: Person = {
 
 ### Tipe Union
 
+TypeScript memungkinkan untuk menggunakan lebih dari satu tipe data untuk variabel atau parameter pada fungsi. Itulah mengapa disebut dengan **union**. Untuk melakukan ini gunnakan karakter pipe ( `|` ) untuk memisahkan tipe data pertama dan selanjutnya.
+
+```typescript
+function checkCode(code: string | number) {
+  if(typeof(code) === 'number') {
+    console.log('Kode berupa number.')
+  } else if(typeof(code) === 'string') {
+    console.log('Kode berupa string.')
+  }
+}
+
+checkCode(123)
+checkCode("ASRUL")
+```
+
+Dari contoh tersebut kita tahu bahwa parameter yang dapat dikirimkan hanya berupa string atau number saja.
+
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
 ***
 
 ### Tipe Literal
+
 
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
