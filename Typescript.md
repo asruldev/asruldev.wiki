@@ -196,10 +196,8 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 - [x] [Tipe Object](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-object)
 - [x] [Tipe Enum](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-enum)
 - [x] [Tipe Union](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-union)
-- [ ] [Tipe Literal](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-literal)
-- [ ] [Tipe Function](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-function)
-- [ ] [Tipe Never](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-never)
-- [ ] [Tipe Unknown dan Any](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-unknown-dan-any)
+- [x] [Tipe Function](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-function)
+- [x] [Tipe Never](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-never)
 
 
 ***
@@ -287,14 +285,36 @@ Dari contoh tersebut kita tahu bahwa parameter yang dapat dikirimkan hanya berup
 
 ***
 
-### Tipe Literal
-
-
-[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
-
-***
 
 ### Tipe Function
+
+Function yang hanya melakukan eksekusi tanpa balikan dapat menggunakan `void` dan jika ada data yanng dikembalikan atau di return maka dapat disesuiaikan tipenya.
+
+```typescript
+function sayHello(name: string): void {
+  console.log("Helo, " + name)
+}
+
+function add(num1: nnumber, num2: number): nnumber {
+  return num1 + num2
+}
+```
+
+Jika mendeklarasikan variable yang digunakan nantinya dalam bentuk Function maka dapat ditulis seperhi berikut.
+
+```
+let pejumlahan: Function
+penjumlahan = add
+console.log(penjumlahan(1, 8))
+```
+
+atau bisa juga seperi berikut
+
+```typescript
+let jumlahkan = (a: number, b: number) => number
+jumlahkan = add
+```
+
 
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
@@ -302,11 +322,15 @@ Dari contoh tersebut kita tahu bahwa parameter yang dapat dikirimkan hanya berup
 
 ### Tipe Never
 
-[💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
+TypeScript memperkenalkan tipe baru yaitu `never`, yang menunjukkan nilai yang tidak akan pernah terjadi.
 
-***
+Jenis tidak pernah digunakan saat yakin bahwa sesuatu tidak akan pernah terjadi. Misalnya, saat menulis fungsi yang tidak akan kembali ke titik akhirnya atau selalu memunculkan pengecualian.
 
-### Tipe Unknown dan Any
+```typescript
+function generateError(message: string, code: number): never {
+  throw {message, errCode: code}
+}
+```
 
 [💻](https://www.typescriptlang.org/play?#code/MYewdgziA2CmB00QHMAUBGADJglEA) Coding time >>>>>>
 
