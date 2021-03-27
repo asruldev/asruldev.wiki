@@ -195,7 +195,7 @@ Jika Anda mencoba meneruskan lebih sedikit, atau lebih, dari jumlah elemen yang 
 
 - [x] [Tipe Object](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-object)
 - [x] [Tipe Enum](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-enum)
-- [ ] [Tipe Union](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-union)
+- [x] [Tipe Union](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-union)
 - [ ] [Tipe Literal](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-literal)
 - [ ] [Tipe Function](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-function)
 - [ ] [Tipe Never](https://github.com/asruldev/asruldev/wiki/Typescript#tipe-never)
