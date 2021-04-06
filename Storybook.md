@@ -8,7 +8,7 @@ Agar mempersingkat tulisan ini saya tidak benar-benar membangun web dengan React
 npx create-react-app sb-asrul
 ```
 
-Setelah berhasil selanjjutnya silahkan masuk ke direktory **sb-asrul** dan uji dengann `npx start`.
+Setelah berhasil selanjjutnya silahkan masuk ke direktory **sb-asrul** dan uji dengann `npm start`.
 
 ### Install Storybook
 
@@ -21,5 +21,7 @@ npx -p @storybook/cli sb init
 Tunggu hingga selesai, jika sudah selesai maka dapat di uji dengan cara:
 
 ```
-npx run storybook
+npm run storybook
 ```
+
+Instalasi telah berhasil, maka setiap file dengan akhiran `*.stories.js` akan ditampilkan di halaman storybook. Untuk panduann penulisan dokumentasi component di storybook bisa membaca [ini](https://storybook.js.org/) dan telah disediakan beberapa contoh oleh storybook saat berhasil diinstall pada folder `src/stories/*`. Thanks 👍🏻 
