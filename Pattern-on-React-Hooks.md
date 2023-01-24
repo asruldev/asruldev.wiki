@@ -109,3 +109,51 @@ function MyComponent() {
 In this example, we have a third-party API that has a specific interface for getting and setting data, and we want to use it in our MyComponent. To do this, we created a custom hook called useAPIAdapter, which acts as an adapter between our component and the third-party API. The hook uses the useState and useEffect hooks to get the data from the API and set the state, and it returns the data and a callback function that can be used to update the data.
 
 In this way, the useAPIAdapter hook adapts the data and behavior of the third-party API to be used with the MyComponent, allowing the component to work seamlessly with the data and behavior of the API, without the component knowing the specifics of the API. The Adapter pattern allows for the integration of different systems and libraries, making the code more flexible and adaptable.
+
+# Singleton pattern
+
+The Singleton pattern is a design pattern that ensures that a class has only one instance throughout the lifetime of an application and provides a global point of access to that instance. In the context of React and React hooks, this pattern can be used to create a singleton service or utility that can be shared across multiple components.
+
+Here's an example of how the Singleton pattern can be implemented in a React application using hooks:
+
+```jsx
+import { useState, useEffect } from 'react';
+
+let singletonInstance = null;
+
+function useSingleton() {
+  const [data, setData] = useState([]);
+
+  if (!singletonInstance) {
+    singletonInstance = { data, setData };
+  }
+
+  return singletonInstance;
+}
+
+function MyComponentA() {
+  const singleton = useSingleton();
+
+  return (
+    <div>
+      {singleton.data.map(d => <p>{d}</p>)}
+    </div>
+  );
+}
+
+function MyComponentB() {
+  const singleton = useSingleton();
+
+  return (
+    <div>
+      <button onClick={() => singleton.setData([...singleton.data, "new data"])}>Add data</button>
+    </div>
+  );
+}
+```
+
+In this example, we created a custom hook called useSingleton that returns a singleton instance of an object with a data and setData property. The hook uses a global variable singletonInstance to store the singleton object, and it checks if an instance already exists before creating a new one.
+
+By using the useSingleton hook, both MyComponentA and MyComponentB have access to the same singleton object and its properties, and any changes made to the singleton object will be reflected in both components. This allows for a shared state or utility that can be accessed from multiple components, without the need to pass props or use context.
+
+It's important to note that, while the Singleton pattern can be useful in certain cases, it can also make the code harder to reason about, test and maintain. Sometimes, it's better to avoid using global state and prefer a more explicit way of passing data between components.
