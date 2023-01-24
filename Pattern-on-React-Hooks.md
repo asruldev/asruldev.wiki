@@ -157,3 +157,83 @@ In this example, we created a custom hook called useSingleton that returns a sin
 By using the useSingleton hook, both MyComponentA and MyComponentB have access to the same singleton object and its properties, and any changes made to the singleton object will be reflected in both components. This allows for a shared state or utility that can be accessed from multiple components, without the need to pass props or use context.
 
 It's important to note that, while the Singleton pattern can be useful in certain cases, it can also make the code harder to reason about, test and maintain. Sometimes, it's better to avoid using global state and prefer a more explicit way of passing data between components.
+
+
+***
+
+# Abstract Factory pattern
+
+The Abstract Factory pattern is a design pattern that provides a way to create families of related or dependent objects without specifying their concrete classes. In the context of React and React hooks, this pattern can be used to create a factory function that returns a specific set of related hooks, depending on the configuration or input provided.
+
+Here's an example of how the Abstract Factory pattern can be implemented in a React application using hooks:
+
+```jsx
+import { useState, useEffect } from 'react';
+
+function useCounter(initialValue) {
+  const [count, setCount] = useState(initialValue);
+  const increment = () => setCount(count + 1);
+  const decrement = () => setCount(count - 1);
+
+  return { count, increment, decrement };
+}
+
+function useForm(initialValues) {
+  const [values, setValues] = useState(initialValues);
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+    setValues({ ...values, [name]: value });
+  };
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    console.log(values);
+  };
+
+  return { values, handleChange, handleSubmit };
+}
+
+function useHooksFactory(type, initialValue) {
+  switch (type) {
+    case 'counter':
+      return useCounter(initialValue);
+    case 'form':
+      return useForm(initialValue);
+    default:
+      throw new Error(`Invalid type: ${type}`);
+  }
+}
+
+function MyComponent() {
+  const counter = useHooksFactory('counter', 0);
+  const form = useHooksFactory('form', { name: '', email: '' });
+
+  return (
+    <div>
+      <div>
+        <button onClick={counter.decrement}>-</button>
+        <span>{counter.count}</span>
+        <button onClick={counter.increment}>+</button>
+      </div>
+      <form onSubmit={form.handleSubmit}>
+        <input
+          type="text"
+          name="name"
+          value={form.values.name}
+          onChange={form.handleChange}
+        />
+        <input
+          type="email"
+          name="email"
+          value={form.values.email}
+          onChange={form.handleChange}
+        />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  );
+}
+```
+
+In this example, we created two factory functions useCounter and useForm that return hooks that handle different functionality. Then we created a useHooksFactory function that takes a type and an initialValue as arguments and returns the appropriate hook depending on the type.
+
+This way the useHooksFactory function acts as an abstract factory that creates a family of related hooks depending on the input provided, and the MyComponent can use these hooks without knowing the specifics of the implementation. This allows for a more flexible and reusable code, making it easier to add new hooks in the future.
