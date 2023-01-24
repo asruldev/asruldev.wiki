@@ -62,3 +62,50 @@ function AnotherChildComponent({ value, setValue }) {
 In this example, the ParentComponent is a composite component that contains two child components: ChildComponent and AnotherChildComponent. The ParentComponent maintains the state of the "value" variable and passes it down to the child components as props, along with a callback function "setValue" that allows the child components to update the state. The child components are able to use the passed down props to update and render themselves.
 
 This way, the ParentComponent acts as a single object that contains other objects, and it can use the child components to achieve a certain behavior. The Composite pattern allows for the creation of complex structures of objects, where the parent component has the ability to treat the child components as a single unit, making the code more reusable and maintainable.
+
+# Adapter pattern
+
+The Adapter pattern is a design pattern that allows two incompatible interfaces to work together. In the context of React and React hooks, this pattern can be used to adapt data or behavior from a third-party library or API to be used in a React component.
+
+Here's an example of how the Adapter pattern can be implemented in a React application using hooks:
+
+```jsx
+import { useState, useEffect } from 'react';
+
+function ThirdPartyAPI() {
+  return {
+    getData: () => { /* returns data in a specific format */ },
+    setData: (data) => { /* sets data in a specific format */ }
+  }
+}
+
+function useAPIAdapter() {
+  const [data, setData] = useState([]);
+
+  useEffect(() => {
+    const api = new ThirdPartyAPI();
+    setData(api.getData());
+  }, []);
+
+  return [data, (newData) => {
+    const api = new ThirdPartyAPI();
+    api.setData(newData);
+    setData(newData);
+  }];
+}
+
+function MyComponent() {
+  const [data, setData] = useAPIAdapter();
+
+  return (
+    <div>
+      {data.map(d => <p>{d}</p>)}
+      <button onClick={() => setData([...data, "new data"])}>Add data</button>
+    </div>
+  );
+}
+```
+
+In this example, we have a third-party API that has a specific interface for getting and setting data, and we want to use it in our MyComponent. To do this, we created a custom hook called useAPIAdapter, which acts as an adapter between our component and the third-party API. The hook uses the useState and useEffect hooks to get the data from the API and set the state, and it returns the data and a callback function that can be used to update the data.
+
+In this way, the useAPIAdapter hook adapts the data and behavior of the third-party API to be used with the MyComponent, allowing the component to work seamlessly with the data and behavior of the API, without the component knowing the specifics of the API. The Adapter pattern allows for the integration of different systems and libraries, making the code more flexible and adaptable.
