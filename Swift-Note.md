@@ -1,0 +1,1 @@
+Halo diriku sendiri, ini adalah catatan belajar Swift yang akan mungkin akan mengingatkanmu dan membantu orang-orang untuk belajar juga
